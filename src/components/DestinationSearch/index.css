@@ -1,18 +1,24 @@
 /* Write your CSS here */
 .bg-conatainer {
+  height: 100vh;
+  width: 100vw;
+
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+
 }
 .destination-search-container {
+
+  width: 80%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: 80%;
-  max-width: 1140px;
+  margin-left:50px;
 }
+
 .heading {
   text-align: center;
   color: #252627;
@@ -59,8 +65,16 @@
 }
 
 @media screen and (min-width: 768px) {
+  .bg-conatainer {
+  height: 100vh;
+  width: 100vw;
+  }
   .destination-search-container {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
     align-items: center;
+    margin-left:150px;
   }
   .heading {
     margin-top: 96px;
